@@ -1,0 +1,36 @@
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.login-title {
+  font-weight: 700;
+  color: #333;
+}
+
+.form-control {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.btn-login {
+  padding: 12px;
+  border-radius: 8px;
+  background: #667eea;
+  color: white;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-login:hover {
+  background: #5368d5;
+  color: white;
+}
+
+a {
+  text-decoration: none;
+}
